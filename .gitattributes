@@ -1,0 +1,2 @@
+# Metin dosyaları her platformda LF; Prettier da bunu bekler.
+* text=auto eol=lf

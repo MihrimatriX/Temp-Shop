@@ -74,7 +74,8 @@ export function StructuredData({ type, data }: StructuredDataProps) {
       id={`structured-data-${type}`}
       type="application/ld+json"
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(getStructuredData()),
+        // Escape "<" so data containing "</script>" cannot break out of the tag.
+        __html: JSON.stringify(getStructuredData()).replace(/</g, "\\u003c"),
       }}
     />
   );

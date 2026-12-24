@@ -2,9 +2,7 @@
 
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { Metadata } from "next";
 import { ProductGrid } from "@/components/product-grid";
-import { CategoryFilter } from "@/components/category-filter";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -13,7 +11,6 @@ import { Input } from "@/components/ui/input";
 import { Search, Filter, SortAsc, SortDesc } from "lucide-react";
 import { useProductStore } from "@/store/product-store";
 import { ProductService } from "@/services/product-service";
-import { Product } from "@/types";
 import { useRouter } from "next/navigation";
 
 function SearchContent() {

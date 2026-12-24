@@ -4,9 +4,11 @@ import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
 import {
   Facebook,
-  Twitter,
   Instagram,
+  Twitter,
   Youtube,
+} from "@/components/ui/brand-icons";
+import {
   Mail,
   Phone,
   MapPin,

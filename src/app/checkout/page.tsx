@@ -9,8 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Separator } from "@/components/ui/separator";
-import { Badge } from "@/components/ui/badge";
-import { ArrowLeft, CreditCard, Truck, MapPin } from "lucide-react";
+import { ArrowLeft, CreditCard, MapPin } from "lucide-react";
 import { formatPrice, PLACEHOLDER_IMAGE } from "@/lib/utils";
 import Link from "next/link";
 import Image from "next/image";
@@ -379,9 +378,7 @@ export default function CheckoutPage() {
                   <div key={item.product.id} className="flex gap-3">
                     <div className="relative w-12 h-12 flex-shrink-0">
                       <Image
-                        src={
-                          item.product.imageUrl || PLACEHOLDER_IMAGE
-                        }
+                        src={item.product.imageUrl || PLACEHOLDER_IMAGE}
                         alt={item.product.productName}
                         fill
                         sizes="60px"

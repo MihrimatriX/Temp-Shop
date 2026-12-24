@@ -83,13 +83,6 @@ export const OrderTimeline = ({
     return config.icon;
   };
 
-  const getStatusColor = (statusType: string, isCompleted: boolean) => {
-    const config = statusConfig[statusType as keyof typeof statusConfig];
-    if (isCompleted) return "bg-green-500";
-    if (statusType === status) return config.color;
-    return "bg-muted";
-  };
-
   const formatDate = (date: Date) => {
     return new Intl.DateTimeFormat("tr-TR", {
       year: "numeric",

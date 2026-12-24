@@ -45,8 +45,7 @@ function normalize(p: BackendProduct): Product {
 // .NET pages in data.items, Spring in data.content; both may also send a bare array.
 function unwrapList(response: ProductList): ProductList {
   const raw = response.data.data as unknown as
-    | BackendProduct[]
-    | { items?: BackendProduct[]; content?: BackendProduct[] };
+    BackendProduct[] | { items?: BackendProduct[]; content?: BackendProduct[] };
   const list = Array.isArray(raw) ? raw : (raw?.items ?? raw?.content ?? []);
   response.data.data = list.map(normalize);
   return response;

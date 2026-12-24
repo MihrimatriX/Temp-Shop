@@ -2,12 +2,10 @@ import {
   Smartphone,
   Laptop,
   Tv,
-  Headphones,
   Camera,
   Gamepad2,
   Shirt,
   Footprints,
-  Handbag,
   Watch,
   Home,
   Sofa,
@@ -836,8 +834,7 @@ export const megaMenuData: MegaMenuData = {
         price: 64999,
         originalPrice: 69999,
         discount: 7,
-        imageUrl:
-          "https://picsum.photos/220/220?random=menu1",
+        imageUrl: "https://picsum.photos/220/220?random=menu1",
         rating: 4.8,
         href: "/products/1",
       },
@@ -847,8 +844,7 @@ export const megaMenuData: MegaMenuData = {
         price: 52999,
         originalPrice: 57999,
         discount: 8,
-        imageUrl:
-          "https://picsum.photos/220/220?random=menu2",
+        imageUrl: "https://picsum.photos/220/220?random=menu2",
         rating: 4.7,
         href: "/products/2",
       },
@@ -858,8 +854,7 @@ export const megaMenuData: MegaMenuData = {
         price: 42999,
         originalPrice: 45999,
         discount: 6,
-        imageUrl:
-          "https://picsum.photos/220/220?random=menu3",
+        imageUrl: "https://picsum.photos/220/220?random=menu3",
         rating: 4.9,
         href: "/products/3",
       },
@@ -869,8 +864,7 @@ export const megaMenuData: MegaMenuData = {
         price: 8999,
         originalPrice: 9999,
         discount: 10,
-        imageUrl:
-          "https://picsum.photos/220/220?random=menu4",
+        imageUrl: "https://picsum.photos/220/220?random=menu4",
         rating: 4.6,
         href: "/products/4",
       },
@@ -1083,7 +1077,11 @@ export const megaMenuData: MegaMenuData = {
             name: "Yemek Masası",
             href: "/categories/home-furniture/yemek-masasi",
           },
-          { id: "bed", name: "Yatak", href: "/categories/home-furniture/yatak" },
+          {
+            id: "bed",
+            name: "Yatak",
+            href: "/categories/home-furniture/yatak",
+          },
           {
             id: "wardrobe",
             name: "Gardırop",
@@ -1121,15 +1119,31 @@ export const megaMenuData: MegaMenuData = {
             href: "/categories/home-furniture/yatak-takimi",
             isPopular: true,
           },
-          { id: "curtain", name: "Perde", href: "/categories/home-furniture/perde" },
-          { id: "carpet", name: "Halı", href: "/categories/home-furniture/hali" },
-          { id: "pillow", name: "Yastık", href: "/categories/home-furniture/yastik" },
+          {
+            id: "curtain",
+            name: "Perde",
+            href: "/categories/home-furniture/perde",
+          },
+          {
+            id: "carpet",
+            name: "Halı",
+            href: "/categories/home-furniture/hali",
+          },
+          {
+            id: "pillow",
+            name: "Yastık",
+            href: "/categories/home-furniture/yastik",
+          },
           {
             id: "blanket",
             name: "Battaniye",
             href: "/categories/home-furniture/battaniye",
           },
-          { id: "towel", name: "Havlu", href: "/categories/home-furniture/havlu" },
+          {
+            id: "towel",
+            name: "Havlu",
+            href: "/categories/home-furniture/havlu",
+          },
           {
             id: "tablecloth",
             name: "Masa Örtüsü",
@@ -1190,8 +1204,16 @@ export const megaMenuData: MegaMenuData = {
             name: "Süs Bitkisi",
             href: "/categories/home-furniture/sus-bitkisi",
           },
-          { id: "mirror", name: "Ayna", href: "/categories/home-furniture/ayna" },
-          { id: "clock", name: "Saat", href: "/categories/home-furniture/saat" },
+          {
+            id: "mirror",
+            name: "Ayna",
+            href: "/categories/home-furniture/ayna",
+          },
+          {
+            id: "clock",
+            name: "Saat",
+            href: "/categories/home-furniture/saat",
+          },
         ],
       },
     ],
@@ -1242,7 +1264,11 @@ export const megaMenuData: MegaMenuData = {
             name: "Spor Aletleri",
             href: "/categories/sports-outdoor/spor-aletleri",
           },
-          { id: "yoga", name: "Yoga & Pilates", href: "/categories/sports-outdoor/yoga" },
+          {
+            id: "yoga",
+            name: "Yoga & Pilates",
+            href: "/categories/sports-outdoor/yoga",
+          },
           {
             id: "cardio",
             name: "Kardiyo Ekipmanları",
@@ -1566,7 +1592,11 @@ export const megaMenuData: MegaMenuData = {
             href: "/categories/books-stationery/kitaplar",
             isPopular: true,
           },
-          { id: "fiction", name: "Kurgu", href: "/categories/books-stationery/kurgu" },
+          {
+            id: "fiction",
+            name: "Kurgu",
+            href: "/categories/books-stationery/kurgu",
+          },
           {
             id: "non-fiction",
             name: "Kurgu Dışı",
@@ -1595,8 +1625,16 @@ export const megaMenuData: MegaMenuData = {
             isPopular: true,
           },
           { id: "cd", name: "CD", href: "/categories/books-stationery/cd" },
-          { id: "vinyl", name: "Vinil", href: "/categories/books-stationery/vinil" },
-          { id: "movies", name: "Film", href: "/categories/books-stationery/film" },
+          {
+            id: "vinyl",
+            name: "Vinil",
+            href: "/categories/books-stationery/vinil",
+          },
+          {
+            id: "movies",
+            name: "Film",
+            href: "/categories/books-stationery/film",
+          },
         ],
       },
       {
@@ -1609,8 +1647,16 @@ export const megaMenuData: MegaMenuData = {
             href: "/categories/books-stationery/kirtasiye",
             isPopular: true,
           },
-          { id: "notebook", name: "Defter", href: "/categories/books-stationery/defter" },
-          { id: "pen", name: "Kalem", href: "/categories/books-stationery/kalem" },
+          {
+            id: "notebook",
+            name: "Defter",
+            href: "/categories/books-stationery/defter",
+          },
+          {
+            id: "pen",
+            name: "Kalem",
+            href: "/categories/books-stationery/kalem",
+          },
           {
             id: "art-supplies",
             name: "Sanat Malzemeleri",
@@ -1733,18 +1779,6 @@ export const megaMenuData: MegaMenuData = {
   },
 };
 
-// Kategori ikonları mapping
-export const categoryIcons: { [key: string]: any } = {
-  Elektronik: Smartphone,
-  Moda: Shirt,
-  "Ev & Yaşam": Home,
-  "Spor & Outdoor": Dumbbell,
-  "Anne & Bebek": Baby,
-  "Kozmetik & Bakım": Heart,
-  "Kitap & Müzik": BookOpen,
-  "Oto & Bahçe": Car,
-};
-
 // Popüler kategoriler
 export const popularCategories = [
   { name: "electronics", href: "/categories/electronics", icon: Smartphone },
@@ -1806,28 +1840,4 @@ export const getCategoryNavLabel = (categoryId: string): string => {
   const cat = allCategoriesData.categories.find((c) => c.id === categoryId);
   if (cat?.name) return cat.name;
   return categoryId.replace(/-/g, " ");
-};
-
-export const getCategoryIcon = (categoryName: string) => {
-  return categoryIcons[categoryName] || Home;
-};
-
-export const getPopularCategories = () => {
-  return popularCategories;
-};
-
-export const searchMegaMenuItems = (searchTerm: string): MegaMenuItem[] => {
-  const results: MegaMenuItem[] = [];
-
-  Object.values(megaMenuData).forEach((category) => {
-    category.columns.forEach((column) => {
-      column.items.forEach((item) => {
-        if (item.name.toLowerCase().includes(searchTerm.toLowerCase())) {
-          results.push(item);
-        }
-      });
-    });
-  });
-
-  return results.slice(0, 10); // İlk 10 sonucu döndür
 };

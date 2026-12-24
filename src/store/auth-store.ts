@@ -8,13 +8,11 @@ import {
   findUserById,
   verifyPassword,
   generateMockToken,
-  verifyMockToken,
   updateUser,
   addUserAddress,
   updateUserAddress,
   deleteUserAddress,
   toggleUserFavorite,
-  addUserOrder,
   MockUser,
   MockAddress,
 } from "@/data/mock-users";

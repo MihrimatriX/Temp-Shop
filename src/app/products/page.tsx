@@ -1,28 +1,21 @@
 "use client";
 
-import { Suspense, useState, useEffect } from "react";
-import { Metadata } from "next";
+import { useState, useEffect } from "react";
 import { ProductGrid } from "@/components/product-grid";
 import { CategorySidebar } from "@/components/category-sidebar";
 import { LoadingSpinner } from "@/components/ui/loading-spinner";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useProductStore } from "@/store/product-store";
 import { ProductService } from "@/services/product-service";
 import { CategoryService } from "@/services/category-service";
-import { Product, Category } from "@/types";
+import { Product } from "@/types";
 import { Filter, Grid, List, SortAsc, SortDesc, Package } from "lucide-react";
 
 export default function ProductsPage() {
-  const {
-    products,
-    categories,
-    loading,
-    setProducts,
-    setCategories,
-    setLoading,
-  } = useProductStore();
+  const { products, loading, setProducts, setCategories, setLoading } =
+    useProductStore();
   const [filteredProducts, setFilteredProducts] = useState<Product[]>([]);
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
   const [sortBy, setSortBy] = useState<

@@ -14,21 +14,15 @@ import { useProductStore } from "@/store/product-store";
 import { ProductService } from "@/services/product-service";
 import { CategoryService } from "@/services/category-service";
 import { CampaignService } from "@/services/campaign-service";
-import { Product, Category, Campaign } from "@/types";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Product, Campaign } from "@/types";
+import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { TrendingUp, Star, Zap, Truck, Shield, Award } from "lucide-react";
 
 export default function HomePage() {
-  const {
-    products,
-    categories,
-    loading,
-    setProducts,
-    setCategories,
-    setLoading,
-  } = useProductStore();
+  const { products, loading, setProducts, setCategories, setLoading } =
+    useProductStore();
   const [featuredProducts, setFeaturedProducts] = useState<Product[]>([]);
   const [campaigns, setCampaigns] = useState<Campaign[]>([]);
   const [trendingProducts, setTrendingProducts] = useState<Product[]>([]);
