@@ -14,12 +14,9 @@ import {
   Camera,
   Send,
   User,
-  Calendar,
   CheckCircle,
-  AlertCircle,
-  Image as ImageIcon,
 } from "lucide-react";
-import { Review, ReviewPhoto } from "@/types";
+import { Review } from "@/types";
 
 export interface ReviewFormData {
   rating: number;

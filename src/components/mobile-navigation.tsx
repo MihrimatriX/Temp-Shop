@@ -31,21 +31,17 @@ import {
   ShoppingCart,
   MapPin,
   ChevronRight,
-  X,
-  Home,
   Package,
   Tag,
   HelpCircle,
   Settings,
   Bell,
   Heart,
-  Truck,
   CreditCard,
   Shield,
   Star,
   Globe,
   Users,
-  Award,
 } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
 

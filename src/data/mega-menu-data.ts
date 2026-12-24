@@ -2,12 +2,10 @@ import {
   Smartphone,
   Laptop,
   Tv,
-  Headphones,
   Camera,
   Gamepad2,
   Shirt,
   Footprints,
-  Handbag,
   Watch,
   Home,
   Sofa,
@@ -1781,18 +1779,6 @@ export const megaMenuData: MegaMenuData = {
   },
 };
 
-// Kategori ikonları mapping
-export const categoryIcons: { [key: string]: any } = {
-  Elektronik: Smartphone,
-  Moda: Shirt,
-  "Ev & Yaşam": Home,
-  "Spor & Outdoor": Dumbbell,
-  "Anne & Bebek": Baby,
-  "Kozmetik & Bakım": Heart,
-  "Kitap & Müzik": BookOpen,
-  "Oto & Bahçe": Car,
-};
-
 // Popüler kategoriler
 export const popularCategories = [
   { name: "electronics", href: "/categories/electronics", icon: Smartphone },
@@ -1854,28 +1840,4 @@ export const getCategoryNavLabel = (categoryId: string): string => {
   const cat = allCategoriesData.categories.find((c) => c.id === categoryId);
   if (cat?.name) return cat.name;
   return categoryId.replace(/-/g, " ");
-};
-
-export const getCategoryIcon = (categoryName: string) => {
-  return categoryIcons[categoryName] || Home;
-};
-
-export const getPopularCategories = () => {
-  return popularCategories;
-};
-
-export const searchMegaMenuItems = (searchTerm: string): MegaMenuItem[] => {
-  const results: MegaMenuItem[] = [];
-
-  Object.values(megaMenuData).forEach((category) => {
-    category.columns.forEach((column) => {
-      column.items.forEach((item) => {
-        if (item.name.toLowerCase().includes(searchTerm.toLowerCase())) {
-          results.push(item);
-        }
-      });
-    });
-  });
-
-  return results.slice(0, 10); // İlk 10 sonucu döndür
 };

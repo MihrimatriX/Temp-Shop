@@ -12,7 +12,6 @@ import {
   Clock,
   CheckCircle,
   Search,
-  HelpCircle,
   FileText,
   Truck,
   CreditCard,

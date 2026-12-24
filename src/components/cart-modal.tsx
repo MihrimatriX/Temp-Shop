@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
-import { useCartStore, CartItem } from "@/store/cart-store";
+import { useCartStore } from "@/store/cart-store";
 import { formatPrice, PLACEHOLDER_IMAGE } from "@/lib/utils";
 import { Minus, Plus, Trash2, ShoppingBag, ArrowRight } from "lucide-react";
 import Image from "next/image";

@@ -5,7 +5,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
 import {
   Select,
   SelectContent,
@@ -19,20 +18,15 @@ import toast from "react-hot-toast";
 import {
   Settings,
   User,
-  Mail,
-  Phone,
-  MapPin,
   Bell,
   Eye,
   EyeOff,
   Save,
   Camera,
   Shield,
-  Globe,
   Moon,
   Sun,
   Monitor,
-  CheckCircle,
   AlertCircle,
   Server,
   Code,

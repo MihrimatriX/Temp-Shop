@@ -17,7 +17,7 @@ import {
   Clock,
 } from "lucide-react";
 import { OrderService } from "@/services/order-service";
-import { OrderDto, OrderItemDto, AddressDto, PaymentMethodDto } from "@/types";
+import { OrderDto } from "@/types";
 
 export default function OrdersPage() {
   const { user, token } = useAuthStore();

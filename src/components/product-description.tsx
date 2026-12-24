@@ -18,8 +18,6 @@ import {
   Globe,
   CreditCard,
   Banknote,
-  ChevronDown,
-  ChevronUp,
   HelpCircle,
 } from "lucide-react";
 

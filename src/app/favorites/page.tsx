@@ -6,7 +6,7 @@ import { useAuthStore } from "@/store/auth-store";
 import { useCartStore } from "@/store/cart-store";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Heart, ShoppingCart, Trash2, Star } from "lucide-react";
+import { Heart, ShoppingCart, Trash2 } from "lucide-react";
 import { FavoriteService } from "@/services/favorite-service";
 import { FavoriteDto } from "@/types";
 

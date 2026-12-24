@@ -1,10 +1,8 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { useProductStore } from "@/store/product-store";
 import { CategoryService } from "@/services/category-service";
 import { Category } from "@/types";
@@ -40,7 +38,7 @@ const categoryStyle: Record<string, [typeof Package, string]> = {
 };
 
 export function CategoryGrid({ onCategorySelect }: CategoryGridProps) {
-  const { categories, loading } = useProductStore();
+  const { loading } = useProductStore();
   const [localCategories, setLocalCategories] = useState<Category[]>([]);
 
   useEffect(() => {

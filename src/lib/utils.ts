@@ -12,21 +12,6 @@ export function formatPrice(price: number): string {
   }).format(price);
 }
 
-export function formatDate(date: Date): string {
-  return new Intl.DateTimeFormat("tr-TR", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  }).format(date);
-}
-
-export function slugify(text: string): string {
-  return text
-    .toLowerCase()
-    .replace(/[^\w ]+/g, "")
-    .replace(/ +/g, "-");
-}
-
 export function debounce<T extends (...args: any[]) => any>(
   func: T,
   wait: number,

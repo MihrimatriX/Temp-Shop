@@ -1,30 +1,23 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Metadata } from "next";
 import { CategoryGrid } from "@/components/category-grid";
 import { CategorySidebar } from "@/components/category-sidebar";
 import { ProductGrid } from "@/components/product-grid";
 import { HeroSection } from "@/components/hero-section";
 import { Breadcrumb } from "@/components/breadcrumb";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useProductStore } from "@/store/product-store";
 import { CategoryService } from "@/services/category-service";
 import { ProductService } from "@/services/product-service";
-import { Category, Product } from "@/types";
+import { Category } from "@/types";
 import { Filter, Grid, List, SortAsc, SortDesc, Package } from "lucide-react";
 
 export default function CategoriesPage() {
-  const {
-    products,
-    categories,
-    loading,
-    setProducts,
-    setCategories,
-    setLoading,
-  } = useProductStore();
+  const { products, loading, setProducts, setCategories, setLoading } =
+    useProductStore();
   const [selectedCategory, setSelectedCategory] = useState<Category | null>(
     null,
   );

@@ -10,8 +10,6 @@ import {
   TrendingUp,
   Clock,
   Star,
-  Heart,
-  Eye,
   ArrowRight,
   X,
   MapPin,

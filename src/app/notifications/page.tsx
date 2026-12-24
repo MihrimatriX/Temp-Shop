@@ -13,7 +13,6 @@ import {
   AlertCircle,
   Settings,
   Filter,
-  Search,
   MoreVertical,
   Trash2,
   Archive,

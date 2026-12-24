@@ -5,8 +5,7 @@ import { useState } from "react";
 import { Settings, Server, Database, Zap } from "lucide-react";
 
 export const BackendSwitch = () => {
-  const { config, setBackendType, setDotnetUrl, setSpringUrl } =
-    useBackendStore();
+  const { config, setBackendType } = useBackendStore();
   const [isOpen, setIsOpen] = useState(false);
 
   const handleBackendChange = (type: "dotnet" | "spring" | "mock") => {

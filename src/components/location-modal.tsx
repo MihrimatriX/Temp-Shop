@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
-import { MapPin, Search, Clock, Check } from "lucide-react";
+import { MapPin, Search, Clock } from "lucide-react";
 
 interface LocationModalProps {
   isOpen: boolean;

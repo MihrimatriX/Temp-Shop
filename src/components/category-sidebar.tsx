@@ -7,11 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
-import { Separator } from "@/components/ui/separator";
 import { useProductStore } from "@/store/product-store";
-import { CategoryService } from "@/services/category-service";
 import { SubCategoryService } from "@/services/subcategory-service";
-import { Category, SubCategory } from "@/types";
+import { SubCategory } from "@/types";
 import {
   ChevronDown,
   ChevronRight,

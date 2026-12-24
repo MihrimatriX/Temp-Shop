@@ -2,7 +2,6 @@
 
 import { PLACEHOLDER_IMAGE } from "@/lib/utils";
 import { ProductCard } from "@/components/product-card";
-import { LoadingSpinner } from "@/components/ui/loading-spinner";
 import { ProductGridSkeleton } from "@/components/ui/skeleton";
 import { Product } from "@/types";
 

@@ -1,10 +1,9 @@
 import { Metadata } from "next";
-import { CampaignGrid } from "@/components/campaign-grid";
 import { HeroSection } from "@/components/hero-section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Calendar, Clock, Tag, ArrowRight } from "lucide-react";
+import { Calendar, Clock, ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 export const metadata: Metadata = {

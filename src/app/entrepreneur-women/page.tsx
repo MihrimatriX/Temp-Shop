@@ -10,7 +10,6 @@ import {
   TrendingUp,
   ShoppingBag,
   ArrowRight,
-  Quote,
   CheckCircle,
   Target,
 } from "lucide-react";
