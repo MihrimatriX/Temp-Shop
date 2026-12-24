@@ -1,27 +1,19 @@
-# dependencies
+# bağımlılıklar
 /node_modules
-/next
-/.next
-/.pnp
-.pnp.js
 
-# testing
+# derleme çıktıları
+/.next
+/out
+*.tsbuildinfo
+next-env.d.ts
+
+# test
 /coverage
 
-# production
-/build
-/out
+# ortam değişkenleri
+.env*
+!.env.example
 
-.env
-.env.local
-.env.development
-.env.production
-
-# misc
+# diğer
 .DS_Store
-
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-tsconfig.tsbuildinfo
-next-env.d.ts

@@ -10,19 +10,19 @@ Canlı demo GitHub Pages'te, mock veriyle çalışıyor: https://mihrimatrix.git
 
 Ana sayfa: hero alanı, kampanya bannerları ve öne çıkan ürünler.
 
-![Ana Sayfa](./image.png)
+![Ana Sayfa](./docs/screenshots/home.png)
 
 Ürün listesi, kişiye özel öneriler ve kategori filtreleri.
 
-![Ürün Listeleme](./image2.png)
+![Ürün Listeleme](./docs/screenshots/products.png)
 
 Ürün detayı, taksit seçenekleri ve ürün özellikleri.
 
-![Ürün Detayı](./image3.png)
+![Ürün Detayı](./docs/screenshots/product-detail.png)
 
 Müşteri yorumları ve sık sorulan sorular.
 
-![Değerlendirmeler ve SSS](./image4.png)
+![Değerlendirmeler ve SSS](./docs/screenshots/reviews-faq.png)
 
 ## Neler var
 
@@ -44,6 +44,8 @@ Sayfalarda metadata, Open Graph ve structured data tanımlı; `robots.txt` ve `s
 - React Hot Toast
 
 ## Kurulum
+
+Node.js 20.9 ya da üstü gerekiyor; CI ve Docker Node 26 LTS kullanıyor.
 
 ```bash
 npm install
@@ -71,9 +73,10 @@ Uygulama statik export olarak derleniyor (`output: "export"`), yani `npm run bui
 npm run build       # out/ klasörünü üretir
 npm run check-links # out/ içindeki her iç linkin bir sayfaya gittiğini kontrol eder
 npm run type-check  # tsc --noEmit
+npm run format      # Prettier ile biçimlendirir
 ```
 
-CI, deploy etmeden önce `check-links` çalıştırıyor; kırık bir link varsa yayın durur.
+CI, deploy etmeden önce `check-links` çalıştırıyor; kırık bir link varsa yayın durur. Aynı derleme ve link kontrolü pull request'lerde de çalışır, ama PR'lardan yayın yapılmaz.
 
 ### GitHub Pages
 
