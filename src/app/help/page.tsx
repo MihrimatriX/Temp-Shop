@@ -44,12 +44,16 @@ const HelpPage = () => {
           <h2 className="text-xl font-semibold mb-4">İletişim</h2>
           <div className="space-y-3">
             <div>
-              <h3 className="font-medium text-foreground">Müşteri Hizmetleri</h3>
+              <h3 className="font-medium text-foreground">
+                Müşteri Hizmetleri
+              </h3>
               <p className="text-muted-foreground text-sm">444 0 123</p>
             </div>
             <div>
               <h3 className="font-medium text-foreground">E-posta</h3>
-              <p className="text-muted-foreground text-sm">destek@tempshop.com</p>
+              <p className="text-muted-foreground text-sm">
+                destek@tempshop.com
+              </p>
             </div>
             <div>
               <h3 className="font-medium text-foreground">Çalışma Saatleri</h3>
@@ -82,7 +86,9 @@ const HelpPage = () => {
             </p>
           </div>
           <div className="bg-card border border-border p-4 rounded-lg shadow-md">
-            <h3 className="font-medium text-foreground mb-2">İade ve Değişim</h3>
+            <h3 className="font-medium text-foreground mb-2">
+              İade ve Değişim
+            </h3>
             <p className="text-muted-foreground text-sm">
               İade koşulları, değişim süreçleri ve iade talepleri hakkında
               bilgiler.

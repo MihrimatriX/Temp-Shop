@@ -379,9 +379,7 @@ export default function CheckoutPage() {
                   <div key={item.product.id} className="flex gap-3">
                     <div className="relative w-12 h-12 flex-shrink-0">
                       <Image
-                        src={
-                          item.product.imageUrl || PLACEHOLDER_IMAGE
-                        }
+                        src={item.product.imageUrl || PLACEHOLDER_IMAGE}
                         alt={item.product.productName}
                         fill
                         sizes="60px"

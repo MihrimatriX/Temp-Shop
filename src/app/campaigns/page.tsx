@@ -263,7 +263,11 @@ export default function CampaignsPage() {
                 icon: "📱",
               },
               { name: "Moda", href: "/categories/women", icon: "👗" },
-              { name: "Ev & Yaşam", href: "/categories/home-furniture", icon: "🏠" },
+              {
+                name: "Ev & Yaşam",
+                href: "/categories/home-furniture",
+                icon: "🏠",
+              },
               { name: "Spor", href: "/categories/sports-outdoor", icon: "⚽" },
               {
                 name: "Anne & Bebek",

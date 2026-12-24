@@ -284,9 +284,7 @@ export default function OrdersPage() {
                           className="flex items-center space-x-3 p-3 bg-muted/50 rounded-lg"
                         >
                           <img
-                            src={
-                              item.productImageUrl || PLACEHOLDER_IMAGE
-                            }
+                            src={item.productImageUrl || PLACEHOLDER_IMAGE}
                             alt={item.productName}
                             className="w-12 h-12 object-cover rounded"
                           />

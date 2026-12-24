@@ -406,7 +406,10 @@ export default function SellerPage() {
                 <div className="flex items-center gap-2">
                   <input type="checkbox" id="terms" required />
                   <label htmlFor="terms" className="text-sm">
-                    <Link href="/terms" className="text-blue-600 hover:underline">
+                    <Link
+                      href="/terms"
+                      className="text-blue-600 hover:underline"
+                    >
                       Kullanım şartlarını
                     </Link>{" "}
                     ve

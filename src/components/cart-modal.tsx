@@ -80,9 +80,7 @@ export function CartModal({ isOpen, onClose }: CartModalProps) {
                   >
                     <div className="relative w-20 h-20 flex-shrink-0">
                       <Image
-                        src={
-                          item.product.imageUrl || PLACEHOLDER_IMAGE
-                        }
+                        src={item.product.imageUrl || PLACEHOLDER_IMAGE}
                         alt={item.product.productName}
                         fill
                         sizes="80px"

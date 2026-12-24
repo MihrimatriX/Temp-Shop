@@ -65,7 +65,9 @@ export function ReviewSummary({ summary, className }: ReviewSummaryProps) {
             return (
               <div key={rating} className="flex items-center gap-3">
                 <div className="flex items-center gap-1 w-16">
-                  <span className="text-sm text-muted-foreground">{rating}</span>
+                  <span className="text-sm text-muted-foreground">
+                    {rating}
+                  </span>
                   <StarRating rating={1} size="sm" />
                 </div>
 
