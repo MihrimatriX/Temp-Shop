@@ -35,7 +35,7 @@ Sayfalarda metadata, Open Graph ve structured data tanımlı; `robots.txt` ve `s
 ## Teknolojiler
 
 - Next.js 16 (App Router), React 19
-- TypeScript 5.9, strict mode açık
+- TypeScript 7, strict mode açık
 - Tailwind CSS 4
 - Zustand 5 (sepet, oturum, ürün ve backend ayarları)
 - Radix UI ve Lucide ikonları
